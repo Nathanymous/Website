@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="102.32031"
+   height="106.47657"
+   viewBox="0 0 102.32031 106.47657"
+   role="img"
+   aria-labelledby="title desc"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="greater-than-slash-logo.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="10.0144"
+     inkscape:cx="140.79725"
+     inkscape:cy="78.23734"
+     inkscape:window-width="2560"
+     inkscape:window-height="1351"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="102.32031"
+       height="106.47657"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <title
+     id="title">Greater-than slash logo</title>
+  <desc
+     id="desc">A bold, minimal green greater-than sign followed by a slash.</desc>
+  <text
+     x="26.742186"
+     y="84.710938"
+     text-anchor="middle"
+     fill="#3ecf8e"
+     font-family="Zodiak, Georgia, serif"
+     font-size="112px"
+     font-weight="700"
+     letter-spacing="-8"
+     id="greater-than">&gt;</text>
+  <text
+     x="79.625"
+     y="83.289062"
+     text-anchor="middle"
+     fill="#3ecf8e"
+     font-family="Zodiak, Georgia, serif"
+     font-size="112px"
+     font-weight="700"
+     letter-spacing="-8"
+     id="slash">/</text>
+</svg>

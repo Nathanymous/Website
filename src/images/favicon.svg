@@ -7,8 +7,11 @@
    aria-labelledby="title desc"
    version="1.1"
    id="svg1"
-   sodipodi:docname="greater-than-slash-logo.svg"
+   sodipodi:docname="favicon.svg"
    inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   inkscape:export-filename="favicon.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -25,11 +28,11 @@
      inkscape:pagecheckerboard="1"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="10.0144"
-     inkscape:cx="140.79725"
-     inkscape:cy="78.23734"
+     inkscape:cx="68.950711"
+     inkscape:cy="54.271849"
      inkscape:window-width="2560"
      inkscape:window-height="1351"
-     inkscape:window-x="-9"
+     inkscape:window-x="2551"
      inkscape:window-y="-9"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg1">
@@ -46,24 +49,14 @@
      id="title">Greater-than slash logo</title>
   <desc
      id="desc">A bold, minimal green greater-than sign followed by a slash.</desc>
-  <text
-     x="26.742186"
-     y="84.710938"
-     text-anchor="middle"
-     fill="#3ecf8e"
-     font-family="Zodiak, Georgia, serif"
-     font-size="112px"
-     font-weight="700"
-     letter-spacing="-8"
-     id="greater-than">&gt;</text>
-  <text
-     x="79.625"
-     y="83.289062"
-     text-anchor="middle"
-     fill="#3ecf8e"
-     font-family="Zodiak, Georgia, serif"
-     font-size="112px"
-     font-weight="700"
-     letter-spacing="-8"
-     id="slash">/</text>
+  <path
+     d="M 54.687498,57.039062 -1.9073486e-6,84.382812 V 74.101562 L 42.984373,53.265625 -1.9073486e-6,32.375 V 22.09375 L 54.687498,49.4375 Z"
+     id="greater-than"
+     style="font-weight:700;font-size:112px;font-family:Zodiak, Georgia, serif;letter-spacing:-8;text-anchor:middle;fill:#3ecf8e"
+     aria-label="&gt;" />
+  <path
+     d="M 102.32031,0 64.53125,106.47656 H 54.6875 L 92.367187,0 Z"
+     id="slash"
+     style="font-weight:700;font-size:112px;font-family:Zodiak, Georgia, serif;letter-spacing:-8;text-anchor:middle;fill:#3ecf8e"
+     aria-label="/" />
 </svg>
